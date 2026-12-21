@@ -23,3 +23,5 @@ payload:
   # 补充apple_cn_rules
   - DOMAIN,gdmf.apple.com
   - DOMAIN,bpapi.apple.com
+  # NAT测试
+  - DOMAIN,stun.voipbuster.com
