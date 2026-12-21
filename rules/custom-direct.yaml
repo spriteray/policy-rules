@@ -25,5 +25,3 @@ payload:
   - DOMAIN,bpapi.apple.com
   # NAT测试
   - DOMAIN,stun.voipbuster.com
-  # STUN
-  - AND,((NETWORK,UDP),(DST-PORT,3478))
