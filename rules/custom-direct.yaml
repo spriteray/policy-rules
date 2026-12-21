@@ -25,5 +25,3 @@ payload:
   - DOMAIN,bpapi.apple.com
   # NAT测试
   - DOMAIN,stun.voipbuster.com
-  # tailscale DERP
-  - DOMAIN-WILDCARD,derp*.tailscale.com
