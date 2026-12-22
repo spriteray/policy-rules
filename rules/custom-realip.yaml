@@ -1,0 +1,3 @@
+payload:
+  # tailscale derp list
+  - DOMAIN-WILDCARD,derp*.tailscale.com
